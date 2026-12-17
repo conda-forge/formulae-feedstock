@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.0"
+  version: "0.12.0"
 
 package:
   name: formulae
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/formulae/formulae-${{ version }}.tar.gz
-  sha256: ddfd7b0729239ee4edc4600fa66bf4af01d36adc91688d6940387eb721dda07f
+  sha256: c3cd571af4933f842b386deeb9eb29af03cd41a2553397cce5164211da5ac753
 
 build:
   number: 0
